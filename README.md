@@ -2,7 +2,7 @@
 
 **Data, ML & AI Engineer Specialist** · MLOps, GenAI & AI Agents · MSc in AI Candidate · Remote, Brazil
 
-I take AI to production: the pipelines underneath it, the serving on top of it, and the agents around it.
+I build end-to-end data and AI solutions across GCP, AWS, and Azure, covering data platforms, feature engineering, real-time ML serving, and multi-agent systems. Everything is grounded in strong data quality, monitoring, and governance.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge)](https://www.linkedin.com/in/leandrovidigal)
 [![Portfolio](https://img.shields.io/badge/Portfolio-24292F?style=for-the-badge)](https://leandro-vidigal-portfolio.netlify.app/)
@@ -59,7 +59,7 @@ Open to conversations about Data, ML and AI Engineering. The best way to reach m
 
 **Especialista em Engenharia de Dados, ML e IA** · MLOps, GenAI e Agentes de IA · Mestrando em IA · Remoto, Brasil
 
-Eu levo IA para produção: os pipelines que a sustentam, a entrega dos modelos em tempo real e os agentes em volta dela.
+Construo soluções de dados e IA de ponta a ponta em GCP, AWS e Azure, com plataformas de dados, engenharia de features, modelos de ML servidos em tempo real e sistemas multiagente. Tudo com base sólida em qualidade de dados, monitoramento e governança.
 
 ### O que eu faço
 
