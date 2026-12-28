@@ -1,96 +1,85 @@
-### Olá eu sou o Leandro Vidigal 🖐🏻
-#### Data Engineer & AI | Analytics Engineer | AI Agents | ETL/ELT | Databricks, Snowflake, BigQuery | dbt, Airflow, Dataform | Python & SQL | GCP, AWS, Azure | Remote
-[![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leandrovidigal)
+# Hi, I'm Leandro Vidigal 👋
 
-#### Formação
-- Especialização - Agentes de AI com Redes Generativas | Institut d'Intelligence Artificielle Appliquée – I²A²  (2025)
--	Especialização - Data Science: Decisões Baseadas em Dados | - Massachusetts Institute of Technology - MIT (2025)
--	Cientista de Dados | Escola Britânica de Artes Criativas e Tecnologia - EBAC (2024)
--	Engenheiro de Dados | Faculdade XP Educação (2024)
--	Analista de Sistemas | Centro Universitário Joaquim Nabuco de Recife (2022)
--	Engenheiro de Controle Automação | Universidade do Estado do Amazonas (2013)
+**Data, ML & AI Engineer Specialist** · MLOps, GenAI & AI Agents · MSc in AI Candidate · Remote, Brazil
 
-#### Experiência Profissional
-Sou Engenheiro de Dados com mais de 12 anos de experiência em ambientes corporativos complexos — de bancos a startups, passando por órgãos públicos e multinacionais. Nos últimos 6 anos, atuei com foco em engenharia de dados e analytics engineering, projetando pipelines escaláveis, confiáveis e orientados à performance.
+I take AI to production: the pipelines underneath it, the serving on top of it, and the agents around it.
 
-Desenvolvo soluções ELT/ETL robustas utilizando Python, SQL, dbt, Airflow, Dataform e Spark, em arquiteturas modernas baseadas em Databricks, Snowflake, BigQuery e Redshift. Tenho sólida experiência em ambientes cloud (GCP, AWS e Azure), com ênfase em governança, qualidade dos dados, particionamento eficiente e custo-benefício.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge)](https://www.linkedin.com/in/leandrovidigal)
+[![Portfolio](https://img.shields.io/badge/Portfolio-24292F?style=for-the-badge)](https://leandro-vidigal-portfolio.netlify.app/)
+[![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge)](https://medium.com/@leandro.vidigal)
 
-Especialidades:
-• Engenharia de Dados e Analytics Engineering
-• Orquestração e transformação com dbt, Airflow e Dataform
-• Databricks, Snowflake, BigQuery e Redshift
-• Pipelines em Python e SQL com foco em performance
-• Ambientes GCP, AWS e Azure
-• Monitoramento, testes automatizados, CI/CD e versionamento
-• Integração de dados estruturados e não estruturados
-• Modelagem voltada a produtos de dados e KPIs confiáveis
+🇧🇷 [Versão em português](#-português)
 
-Atuo lado a lado com áreas de negócio e engenharia, garantindo que os dados sirvam como base confiável para decisões estratégicas, produtos analíticos e painéis operacionais. Meu trabalho é entregar dados bem modelados, documentados e prontos para uso — com escalabilidade, segurança e rastreabilidade.
+## What I do
 
-#### Tecnologias que utilizo no meu dia a dia
-<div style="display: inline_block"><br/>
-  <img align="center" alt="html5" src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=Google%20Cloud&logoColor=white" /> 
-  <img align="center" alt="html5" src="https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" /> 
-  <img align="center" alt="html5" src="https://img.shields.io/badge/-SQL-000?&logo=MySQL&logoColor=4479A1" /> 
-  <img align="center" alt="html5" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-</div>
+- **ML in production.** I take fraud detection models from the data scientist's notebook to real-time decisions: feature engineering, low-latency serving, safe rollout and monitoring.
+- **Data platforms.** 7+ years building pipelines on GCP, AWS, Azure and Databricks, with data quality frameworks, Airflow reliability and LGPD/GDPR governance.
+- **AI agents.** I build multi-agent systems with Google ADK and knowledge graphs, evaluated with LLM-as-judge.
+- **Currently studying.** MSc in Artificial Intelligence at Woolf University / Udacity (2026–2028).
 
-#### Habilidades Técnicas
+My background covers banking, energy, healthcare, retail and the electronics industry.
 
-- **Engenharia de Dados**: Desenvolvimento e otimização de pipelines de dados em ambientes Cloud (**AWS**, **GCP**); automação com CI/CD (Docker, Kubernetes, Jenkins).
-- **Big Data**: Processamento e análise de grandes volumes de dados utilizando Hadoop, Spark e Kafka.
-- **Machine Learning**: Desenvolvimento de modelos preditivos com Python (Pandas, NumPy, Scikit-learn); implementação de pipelines de ML em produção.
-- **Análise Estatística**: Aplicação de estatística descritiva e inferencial; técnicas avançadas como regressão, teste de hipóteses e ANOVA.
-- **Análise e Visualização de Dados**: Criação de dashboards dinâmicos com Power BI e Python (Matplotlib, Seaborn); geração de insights para decisões baseadas em dados.
-- **Bancos de Dados**: Modelagem e consultas avançadas em bancos de dados SQL (PostgreSQL, MySQL, Redshift) e NoSQL.
-- **Computação em Nuvem**: Experiência com AWS (Redshift, S3, Lambda) e GCP (BigQuery, Dataflow).
-- **Orquestração e ETL**: Gestão de pipelines de dados com Airflow, DBT e ferramentas de automação.
-- **Metodologias Ágeis**: Uso de Scrum para gestão de projetos e equipes.
+## Tech stack
 
-#### Contato
-Estou sempre aberto a novas oportunidades e colaborações na área de Dados. Se você está interessado em meu trabalho ou deseja discutir projetos potenciais, sinta-se à vontade para entrar em contato.
+| Area | Tools |
+|---|---|
+| **Languages** | Python · SQL · PySpark |
+| **ML & MLOps** | LightGBM · Vertex AI (Feature Store) · MLflow · SageMaker |
+| **AI agents & GenAI** | Google ADK · LLM pipelines · Neo4j |
+| **Data platforms** | BigQuery · Databricks · Snowflake · Redshift · Bigtable |
+| **Pipelines & streaming** | Airflow · dbt · Dataform · Dataproc · Kafka · Pub/Sub |
+| **Cloud & DevOps** | GCP · AWS · Azure · Cloud Run · Docker · Kubernetes · Terraform · GitHub Actions |
 
-______________________________________________________________________________________________________________________________________________________________________
+## Selected projects
 
-### EN
-### Hi, I'm Leandro Vidigal 🖐🏻
+| Project | What it shows |
+|---|---|
+| [beecrowd-data-pipeline](https://github.com/leandroavidigal/beecrowd-data-pipeline) | End-to-end pipeline with Medallion Architecture, star schema, data quality and quarantine. DuckDB, Docker, Jenkins, Neo4j, pytest |
+| [Agentes_de_AI](https://github.com/leandroavidigal/Agentes_de_AI) | AI agent for exploratory analysis of credit card fraud: ask in Portuguese, get charts, metrics and a PDF report. LangChain, OpenAI, Streamlit |
+| [ProjetoCadastra](https://github.com/leandroavidigal/ProjetoCadastra) | Crypto Explorer: API ingestion, relational model and an interactive app. Python, SQLAlchemy, Streamlit |
+| [Ciencia-de-Dados](https://github.com/leandroavidigal/Ciencia-de-Dados) | Machine learning studies: ensembles, decision trees, clustering and credit scoring |
 
-#### Data Engineer & AI | Analytics Engineer | AI Agents | ETL/ELT | Databricks, Snowflake, BigQuery | dbt, Airflow, Dataform | Python & SQL | GCP, AWS, Azure | Remote
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leandrovidigal)
+## Education
 
+- **MSc, Artificial Intelligence** · Woolf University / Udacity (2026–2028, in progress)
+- **Specialization, AI Agents with Generative Networks** · I²A² (2025)
+- **Specialization, Data Science & Big Data** · MIT Professional Education (2024–2025)
+- **Postgraduate, Data Engineering** · XP Educação / IGTI (2023–2024)
+- **Data Scientist program** · EBAC (2024)
+- **Systems Analysis** · Centro Universitário Joaquim Nabuco (2022)
+- **BSc, Control & Automation Engineering** · Universidade do Estado do Amazonas (2009–2013)
 
-#### Education
-- Specialization – AI Agents with Generative Networks | Institut d'Intelligence Artificielle Appliquée – I²A² (2025)
--	Specialization in Data Science and Big Data: Data-Driven Decision Making - MIT (2025)
--	Data Scientist (2024)
--	Data Engineer (2024)
--	Systems Analyst (2022)
--	Control and Automation Engineer (2013)
+## Contact
 
-#### Professional Experience
-I am a Data Engineer with more than 12 years of experience in complex corporate environments—ranging from banks to startups, as well as public agencies and multinationals. Over the last 6 years, I have focused on data engineering and analytics engineering, designing scalable, reliable, and performance-oriented pipelines.
+Open to conversations about Data, ML and AI Engineering. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/leandrovidigal).
 
-I develop robust ELT/ETL solutions using Python, SQL, dbt, Airflow, Dataform, and Spark, within modern architectures based on Databricks, Snowflake, BigQuery, and Redshift. I have solid experience in cloud environments (GCP, AWS, and Azure), with emphasis on governance, data quality, efficient partitioning, and cost-effectiveness.
+---
 
-#### Technologies I Use Daily
-<div style="display: inline_block"><br/>
-  <img align="center" alt="html5" src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=Google%20Cloud&logoColor=white" /> 
-  <img align="center" alt="html5" src="https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" /> 
-  <img align="center" alt="html5" src="https://img.shields.io/badge/-SQL-000?&logo=MySQL&logoColor=4479A1" /> 
-  <img align="center" alt="html5" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-</div>
+## 🇧🇷 Português
 
-#### Technical Skills
-- Data Engineering: Development and optimization of data pipelines in Cloud environments (AWS, GCP); automation with CI/CD (Docker, Kubernetes, Jenkins).
-- Big Data: Processing and analysis of large data volumes using Hadoop, Spark, and Kafka.
-- Machine Learning: Development of predictive models with Python (Pandas, NumPy, Scikit-learn); implementation of ML pipelines in production.
-- Statistical Analysis: Application of descriptive and inferential statistics; advanced techniques like regression, hypothesis testing, and ANOVA.
-- Data Analysis and Visualization: Creation of dynamic dashboards with Power BI and Python (Matplotlib, Seaborn); generating insights for data-driven decisions.
-- Databases: Modeling and advanced queries in SQL (PostgreSQL, MySQL, Redshift) and NoSQL databases.
-- Cloud Computing: Experience with AWS (Redshift, S3, Lambda) and GCP (BigQuery, Dataflow).
-- Orchestration and ETL: Management of data pipelines with Airflow, DBT, and automation tools.
-- Agile Methodologies: Use of Scrum for project and team management.
+**Especialista em Engenharia de Dados, ML e IA** · MLOps, GenAI e Agentes de IA · Mestrando em IA · Remoto, Brasil
 
-#### Contact
-I am always open to new opportunities and collaborations in the field of Data. If you are interested in my work or would like to discuss potential projects, feel free to get in touch.
+Eu levo IA para produção: os pipelines que a sustentam, a entrega dos modelos em tempo real e os agentes em volta dela.
 
+### O que eu faço
+
+- **ML em produção.** Levo modelos de detecção de fraude do notebook do cientista de dados até a decisão em tempo real: engenharia de features, resposta em baixa latência, implantação segura e monitoramento.
+- **Plataformas de dados.** Mais de 7 anos construindo pipelines em GCP, AWS, Azure e Databricks, com frameworks de qualidade de dados, confiabilidade em Airflow e governança LGPD/GDPR.
+- **Agentes de IA.** Construo sistemas multiagente com Google ADK e grafos de conhecimento, avaliados com LLM-as-judge.
+- **Estudando agora.** Mestrado em Inteligência Artificial na Woolf University / Udacity (2026–2028).
+
+Minha experiência passa por bancos, energia, saúde, varejo e indústria de eletrônicos.
+
+### Formação
+
+- **Mestrado em Inteligência Artificial** · Woolf University / Udacity (2026–2028, em andamento)
+- **Especialização em Agentes de IA com Redes Generativas** · I²A² (2025)
+- **Especialização em Data Science e Big Data** · MIT Professional Education (2024–2025)
+- **Pós-graduação em Engenharia de Dados** · XP Educação / IGTI (2023–2024)
+- **Cientista de Dados** · EBAC (2024)
+- **Análise de Sistemas** · Centro Universitário Joaquim Nabuco (2022)
+- **Engenharia de Controle e Automação** · Universidade do Estado do Amazonas (2009–2013)
+
+### Contato
+
+Aberto a conversas sobre Engenharia de Dados, ML e IA. O melhor caminho é o [LinkedIn](https://www.linkedin.com/in/leandrovidigal).
